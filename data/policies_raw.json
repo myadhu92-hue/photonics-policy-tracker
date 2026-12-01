@@ -97,13 +97,16 @@
   "amount": null,
   "currency": null,
   "amount_note": null,
-  "summary": "China's first comprehensive export-control statute, with dual-use lists and end-user rules; it is the legal basis for the later gallium, germanium and indium controls.",
-  "source": "White & Case",
-  "url": "https://whitecase.com/insight-alert/china-enacts-export-control-law-following-its-announcement-unreliable-entities-list",
+  "summary": "Formalises China's export-control regime for dual-use, military and nuclear items, with end-user and end-use checks and a blacklist for foreign importers and end users.",
+  "source": "WilmerHale",
+  "url": "https://wilmerhale.com/insights/client-alerts/20201021-chinas-new-export-control-law",
   "short": null,
   "added_on": "2026-11-19",
-  "last_verified": "2026-11-20",
-  "in_scope": true
+  "last_verified": "2026-12-01",
+  "in_scope": false,
+  "changed_on": "2026-12-01",
+  "change_note": "Re-sourced (old link dead). Moved out of scope: without the unsupported link to the gallium and germanium controls, its text does not name photonics or the listed materials.",
+  "excluded_reason": "The law's text, as the cited source describes it, does not name photonics, optics, lasers, gallium or germanium; the later gallium and germanium controls are tracked separately."
  },
  {
   "id": "us-2021-ndaa-chips",
@@ -315,7 +318,7 @@
   "short": "CPFC upgrade (Canada)",
   "instrument_id": "ca-cpfc",
   "added_on": "2026-11-19",
-  "last_verified": "2026-11-20",
+  "last_verified": "2026-12-01",
   "in_scope": true
  },
  {
@@ -602,14 +605,16 @@
   "amount": null,
   "currency": null,
   "amount_note": null,
-  "summary": "Federal plan to build Australia's quantum industry; its technology map lists photonics and optics among enabling capabilities. It underpins later measures such as the Critical Technologies Challenge Program.",
+  "summary": "Federal plan to build Australia's quantum industry; its technology map lists photonics and optics among its technology areas. It underpins later measures such as the Critical Technologies Challenge Program.",
   "source": "Department of Industry, Science and Resources",
   "url": "https://www.industry.gov.au/sites/default/files/2023-05/national-quantum-strategy.pdf",
   "short": null,
   "instrument_id": "au-quantum",
   "added_on": "2026-11-19",
-  "last_verified": "2026-11-20",
-  "in_scope": true
+  "last_verified": "2026-12-01",
+  "in_scope": true,
+  "changed_on": "2026-12-01",
+  "change_note": "Wording aligned with the strategy: photonics and optics are one of its technology areas."
  },
  {
   "id": "uk-2023-semis-strategy",
@@ -1011,7 +1016,7 @@
   "short": "PsiQuantum (Australia)",
   "instrument_id": "au-quantum",
   "added_on": "2026-11-19",
-  "last_verified": "2026-11-20",
+  "last_verified": "2026-12-01",
   "in_scope": true,
   "changed_on": "2026-11-20",
   "change_note": "Wording now follows the joint release (fault-tolerant computer in Brisbane)."
@@ -1095,7 +1100,7 @@
   "photonics_amount_final": true,
   "instrument_id": "au-quantum",
   "added_on": "2026-11-19",
-  "last_verified": "2026-11-20",
+  "last_verified": "2026-12-01",
   "in_scope": true,
   "changed_on": "2026-11-20",
   "change_note": "Strategy figure corrected to A$89.7M (it was A$83.7M)."
@@ -1234,7 +1239,7 @@
   "short": null,
   "instrument_id": "cn-ga-ge",
   "added_on": "2026-11-19",
-  "last_verified": "2026-11-28",
+  "last_verified": "2026-12-01",
   "in_scope": true,
   "changed_on": "2026-11-28",
   "change_note": "Summary updated: the suspension of the US-specific clause now runs to 27 Jan 2027."
@@ -1264,7 +1269,7 @@
   "contained_in": "us-2022-chips-act",
   "instrument_id": "coherent-inp",
   "added_on": "2026-11-19",
-  "last_verified": "2026-11-20",
+  "last_verified": "2026-12-01",
   "in_scope": true,
   "changed_on": "2026-11-20",
   "change_note": "Re-sourced: NIST's project page was edited in June 2026 and now shows the later $50M figure. Date set to the 5 Dec 2024 announcement."
@@ -1403,7 +1408,7 @@
   "short": null,
   "instrument_id": "tw-siph",
   "added_on": "2026-11-19",
-  "last_verified": "2026-11-20",
+  "last_verified": "2026-12-01",
   "in_scope": true
  },
  {
@@ -1533,13 +1538,15 @@
   "amount": 223,
   "currency": "CAD",
   "amount_note": "C$223M programme; first round C$35.6M incl. C$13.4M ISED",
-  "summary": "First round of the CMC Microsystems-run initiative: 20 projects across photonics, MEMS, quantum and compound semiconductors. A May 2026 challenge added C$10.7M for 11 projects in edge AI, optical interconnects and sensing.",
+  "summary": "First round of the CMC Microsystems-run initiative: 20 projects across photonics, MEMS, quantum and compound semiconductors. A May 2026 edge-computing challenge added over C$10.7M for 11 projects.",
   "source": "CMC Microsystems",
   "url": "https://www.cmc.ca/accelerating-canadas-semiconductor-industry/",
   "short": null,
   "added_on": "2026-11-19",
-  "last_verified": "2026-11-20",
-  "in_scope": true
+  "last_verified": "2026-12-01",
+  "in_scope": true,
+  "changed_on": "2026-12-01",
+  "change_note": "May 2026 round re-described from CMC's own announcement; \"optical interconnects\" removed as unsupported."
  },
  {
   "id": "eu-2025-quantum-strategy",
@@ -1647,7 +1654,7 @@
   "url": "https://dserver.bundestag.de/btd/21/011/2101100.pdf",
   "short": null,
   "added_on": "2026-11-19",
-  "last_verified": "2026-11-20",
+  "last_verified": "2026-12-01",
   "in_scope": true
  },
  {
@@ -1781,7 +1788,7 @@
   "short": null,
   "instrument_id": "cn-ga-ge",
   "added_on": "2026-11-19",
-  "last_verified": "2026-11-28",
+  "last_verified": "2026-12-01",
   "in_scope": true,
   "changed_on": "2026-11-28",
   "change_note": "Pause continued to 27 Jan 2027 by MOFCOM Announcement No. 59 of 2026, now its own entry; watch date moved there."
@@ -1811,7 +1818,7 @@
   "short": null,
   "instrument_id": "cn-ga-ge",
   "added_on": "2026-11-28",
-  "last_verified": "2026-11-28",
+  "last_verified": "2026-12-01",
   "in_scope": true
  },
  {
@@ -1864,7 +1871,7 @@
   "short": null,
   "instrument_id": "sg-semis",
   "added_on": "2026-11-19",
-  "last_verified": "2026-11-20",
+  "last_verified": "2026-12-01",
   "in_scope": true
  },
  {
@@ -1884,7 +1891,7 @@
   "amount": null,
   "currency": null,
   "amount_note": null,
-  "summary": "Would restrict new federal and critical-infrastructure use of LiDAR from foreign-adversary-linked firms at once (legacy kit gets five years) and bar new transactions nationwide after three years, with waivers and research carve-outs. Select Committee Chair Moolenaar co-sponsored in June 2026; still in committee.",
+  "summary": "Would restrict new federal and critical-infrastructure use of LiDAR from foreign-adversary-linked firms at once (legacy kit gets five years) and bar new transactions nationwide after three years, with waivers and research carve-outs. Select Committee Chair Moolenaar co-sponsored in June 2026. Its text was submitted to the House Rules Committee as an FY2027 NDAA amendment in June 2026 but was not made in order; the bill (H.R. 6576) has had no action since introduction.",
   "source": "House Select Committee on the CCP (Democrats)",
   "url": "https://democrats-selectcommitteeontheccp.house.gov/media/press-releases/krishnamoorthi-introduces-safe-lidar-act-phase-out-chinese-made-lidar-united",
   "short": null,
@@ -1892,8 +1899,10 @@
   "watch_note": "SAFE LiDAR Act lapses unless enacted before the 119th Congress ends",
   "instrument_id": "us-lidar",
   "added_on": "2026-11-19",
-  "last_verified": "2026-11-20",
-  "in_scope": true
+  "last_verified": "2026-12-01",
+  "in_scope": true,
+  "changed_on": "2026-12-01",
+  "change_note": "Added: its text was submitted as an FY2027 NDAA amendment in June 2026 but not made in order."
  },
  {
   "id": "us-2025-ndaa-ga-ge",
@@ -2072,15 +2081,17 @@
   "scope": "Broader (photonics included)",
   "amount": 12.7,
   "currency": "AUD",
-  "amount_note": "A$12.7M, Round 1 Stage 2 (programme up to A$36M)",
+  "amount_note": "A$12.7M, Round 1 Stage 2 (part of a A$35.9M commitment under the National Quantum Strategy)",
   "summary": "Stage 2 demonstrators include quantum optical imaging for diabetes assessment (Miniprobes) and quantum antennas for through-earth communications in mining (Orica).",
   "source": "Minister for Industry and Innovation",
   "url": "https://www.minister.industry.gov.au/ministers/timayres/media-releases/127-million-support-life-changing-quantum-technology-projects",
   "short": "CTCP round 1 (Australia)",
   "instrument_id": "au-quantum",
   "added_on": "2026-11-19",
-  "last_verified": "2026-11-20",
-  "in_scope": true
+  "last_verified": "2026-12-01",
+  "in_scope": true,
+  "changed_on": "2026-12-01",
+  "change_note": "Programme figure corrected to A$35.9M, as the minister's release puts it (was \"up to A$36M\")."
  },
  {
   "id": "in-2026-ism2",
@@ -2239,7 +2250,7 @@
   "watch_note": "No publication date announced",
   "instrument_id": "uk-photonics-roadmap",
   "added_on": "2026-11-19",
-  "last_verified": "2026-11-20",
+  "last_verified": "2026-12-01",
   "in_scope": true
  },
  {
@@ -2292,7 +2303,7 @@
   "watch_date": "2027-01-03",
   "watch_note": "National Quantum Initiative reauthorisation lapses unless enacted before the 119th Congress ends",
   "added_on": "2026-11-19",
-  "last_verified": "2026-11-20",
+  "last_verified": "2026-12-01",
   "in_scope": true
  },
  {
@@ -2313,14 +2324,16 @@
   "amount": null,
   "currency": null,
   "amount_note": null,
-  "summary": "The NRC will begin spinning off the CPFC into a commercial entity 'with firmly Canadian foundations', following Budget 2025's commitment to look at drawing in private capital to scale the foundry for AI-era photonic chips.",
+  "summary": "The NRC will begin spinning off the CPFC into a commercial entity 'with firmly Canadian foundations', following Budget 2025's commitment to explore private capital to scale the CPFC's operations. The Canada Development Investment Corporation is leading the spin-off process; no investor or completion date has been announced.",
   "source": "National Research Council Canada",
   "url": "https://www.canada.ca/en/national-research-council/news/2026/05/advancing-canadas-capacity-in-photonic-semiconductors-and-ai-innovation.html",
   "short": null,
   "instrument_id": "ca-cpfc",
   "added_on": "2026-11-19",
-  "last_verified": "2026-11-20",
-  "in_scope": true
+  "last_verified": "2026-12-01",
+  "in_scope": true,
+  "changed_on": "2026-12-01",
+  "change_note": "Added: CDEV is leading the spin-off process; no investor or completion announced. Wording tightened to the Budget commitment."
  },
  {
   "precision": "day",
@@ -2349,7 +2362,7 @@
   "photonics_amount_final": true,
   "instrument_id": "us-chips-awards",
   "added_on": "2026-11-19",
-  "last_verified": "2026-11-20",
+  "last_verified": "2026-12-01",
   "in_scope": true
  },
  {
@@ -2375,10 +2388,11 @@
   "url": "https://www.cea.fr/english/Pages/News/cea-tgcc-at-heart-of-european-challenges-computing-quantum-technology-and-semiconductors.aspx",
   "short": null,
   "added_on": "2026-11-19",
-  "last_verified": "2026-11-20",
+  "last_verified": "2026-12-01",
   "in_scope": true,
   "changed_on": "2026-11-20",
-  "change_note": "€550M described as France's IPCEI contribution, as the source puts it."
+  "change_note": "€550M described as France's IPCEI contribution, as the source puts it.",
+  "instrument_id": "fr-quantum"
  },
  {
   "id": "uk-2026-techuk",
@@ -2425,17 +2439,17 @@
   "amount": null,
   "currency": null,
   "amount_note": null,
-  "summary": "Would replace Regulation 2023/1781, explicitly add photonics and PICs to a reinforced Chips for Europe Initiative 2.0, speed up pilot-line industrialisation and add demand-side measures. ITRE leads in Parliament (rapporteur Oliver Schenk, appointed 31 Aug 2026). The Commission says more than €52bn has been committed to production facilities under the first Act. The Council aims to agree its position by December 2026.",
+  "summary": "Would replace Regulation 2023/1781, explicitly add photonics and PICs to a reinforced Chips for Europe Initiative 2.0, speed up pilot-line industrialisation and add demand-side measures. ITRE leads in Parliament (rapporteur Oliver Schenk, EPP). The Commission says more than €52bn has been committed to production facilities under the first Act. A Council Presidency compromise text of 29 Sep 2026 (ST 13545/26) calls photonics and PICs 'key enabling technologies'.",
   "source": "Council of the EU (ST 10094/26)",
   "url": "https://data.consilium.europa.eu/doc/document/ST-10094-2026-INIT/en/pdf",
   "short": null,
-  "watch_note": "No date set: Council position targeted for December 2026; Parliament (ITRE) report pending",
+  "watch_note": "Chips Act 2.0: listed only under 'any other business' at the 3–4 Dec 2026 Competitiveness Council, no Council position yet; Parliament (ITRE) report pending",
   "instrument_id": "eu-chips-act",
   "added_on": "2026-11-19",
-  "last_verified": "2026-11-20",
+  "last_verified": "2026-12-01",
   "in_scope": true,
-  "changed_on": "2026-11-20",
-  "change_note": "Removed an unsupported jobs figure; added the Council's timetable."
+  "changed_on": "2026-12-01",
+  "change_note": "Watch note updated (Chips Act 2.0 is only an 'any other business' item at the 3–4 Dec Council); Council compromise text of 29 Sep added; unverified rapporteur appointment date removed."
  },
  {
   "id": "us-2026-1260h-optics",
@@ -2463,7 +2477,7 @@
   "watch_note": null,
   "instrument_id": "us-lidar",
   "added_on": "2026-11-20",
-  "last_verified": "2026-11-20",
+  "last_verified": "2026-12-01",
   "in_scope": true,
   "changed_on": "2026-11-20",
   "change_note": "Added on 20 Nov 2026; earlier updates had missed it."
@@ -2520,7 +2534,7 @@
   "watch_note": "Final award not yet announced",
   "instrument_id": "coherent-inp",
   "added_on": "2026-11-19",
-  "last_verified": "2026-11-20",
+  "last_verified": "2026-12-01",
   "in_scope": true
  },
  {
@@ -2662,7 +2676,7 @@
   "photonics_amount_final": false,
   "instrument_id": "us-chips-awards",
   "added_on": "2026-11-19",
-  "last_verified": "2026-11-20",
+  "last_verified": "2026-12-01",
   "in_scope": true
  },
  {
@@ -2688,7 +2702,7 @@
   "short": null,
   "watch_note": "No date set; watch for an FCC notice",
   "added_on": "2026-11-19",
-  "last_verified": "2026-11-20",
+  "last_verified": "2026-12-01",
   "in_scope": true
  },
  {
@@ -2738,7 +2752,7 @@
   "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/08/government-of-canada-invests-in-xanadu-to-build-up-advanced-quantum-manufacturing-in-canada.html",
   "short": "Xanadu (Canada)",
   "added_on": "2026-11-19",
-  "last_verified": "2026-11-20",
+  "last_verified": "2026-12-01",
   "in_scope": true,
   "changed_on": "2026-11-20",
   "change_note": "Dropped 'repayable': the release does not say so."
@@ -2823,7 +2837,7 @@
   "short": null,
   "instrument_id": "sg-semis",
   "added_on": "2026-11-19",
-  "last_verified": "2026-11-20",
+  "last_verified": "2026-12-01",
   "in_scope": true
  },
  {
@@ -2936,33 +2950,32 @@
  },
  {
   "id": "eu-2026-quantum-act-draft",
-  "date": "2026-11-10",
+  "date": "2026-11-25",
   "precision": "day",
   "jurisdiction": "European Union",
   "region": "Europe",
-  "title": "Draft EU Quantum Act would favour European suppliers",
+  "title": "Commission proposes EU Quantum Act, restricting some public procurement to EU-controlled suppliers",
   "type": "Legislation & regulation",
   "actor": "Government",
   "tech": [
    "Quantum photonics"
   ],
-  "status": "Reported",
+  "status": "Proposed / pending",
   "scope": "Broader (photonics included)",
   "amount": null,
   "currency": null,
   "amount_note": null,
-  "summary": "A draft seen by The Quantum Insider would largely limit strategic quantum projects and public procurement to EU-controlled firms, require quantum-safe procurement in critical sectors, keep a list of critical quantum components and monitor supply dependencies; an official told MLex in September the proposal could slip into 2027.",
-  "source": "The Quantum Insider",
-  "url": "https://thequantuminsider.com/2026/11/10/draft-eu-quantum-act-would-favor-european-suppliers/",
+  "summary": "Proposed regulation that would let certain public procurement of quantum products and services be restricted to EU-controlled or authorised third-country suppliers, with possible requirements on critical components. The Commission notes EU strengths in enabling technologies 'such as cryogenics and photonics'. It creates no funding programme; an indicative €71M covers implementation in 2028–34. It also sets up a Sovereign Tech Equity Fund, with no size given.",
+  "source": "Council of the EU (ST 16438/26, COM(2026) 965)",
+  "url": "https://data.consilium.europa.eu/doc/document/ST-16438-2026-INIT/en/pdf",
   "short": null,
-  "watch_note": "Commission expected to present the proposal on 24 Nov 2026 (GovInfoSecurity, 20 Nov)",
+  "watch_note": "EU Quantum Act proposal (COM(2026) 965) now goes to Parliament and Council; no dates set",
   "instrument_id": "eu-quantum",
   "added_on": "2026-11-19",
-  "last_verified": "2026-11-22",
+  "last_verified": "2026-12-01",
   "in_scope": true,
-  "watch_date": "2026-11-24",
-  "changed_on": "2026-11-22",
-  "change_note": "Watch note updated: the Commission is expected to present the proposal on 24 Nov 2026."
+  "changed_on": "2026-12-01",
+  "change_note": "Draft became a formal proposal: the Commission adopted COM(2026) 965 on 25 Nov 2026; re-dated, re-sourced and status moved from Reported to Proposed."
  },
  {
   "id": "nl-2026-quix-mission",
@@ -3016,7 +3029,7 @@
   "url": "https://www.imec-int.com/en/press/imec-sets-rd-activities-hokkaido-strengthen-japans-next-generation-semiconductor-and",
   "short": null,
   "added_on": "2026-11-19",
-  "last_verified": "2026-11-20",
+  "last_verified": "2026-12-01",
   "in_scope": true
  },
  {
@@ -3110,7 +3123,7 @@
   "short": null,
   "instrument_id": "de-photonics-germany",
   "added_on": "2026-11-22",
-  "last_verified": "2026-11-22",
+  "last_verified": "2026-12-01",
   "in_scope": true,
   "precision": "day",
   "id": "de-2025-spectaris-quantum",
@@ -3164,7 +3177,7 @@
   "short": null,
   "instrument_id": null,
   "added_on": "2026-11-22",
-  "last_verified": "2026-11-22",
+  "last_verified": "2026-12-01",
   "in_scope": true,
   "precision": "day",
   "id": "fr-2026-photonics-france-plan",
@@ -3190,7 +3203,7 @@
   "short": null,
   "instrument_id": "de-photonics-germany",
   "added_on": "2026-11-22",
-  "last_verified": "2026-11-22",
+  "last_verified": "2026-12-01",
   "in_scope": true,
   "precision": "day",
   "id": "de-2026-photonics-germany-scaling",
@@ -3422,7 +3435,7 @@
   "precision": "day",
   "short": null,
   "added_on": "2026-11-22",
-  "last_verified": "2026-11-22",
+  "last_verified": "2026-12-01",
   "in_scope": true,
   "id": "in-2026-cppics-phase2",
   "date": "2026-10-07",
@@ -3497,5 +3510,243 @@
   "added_on": "2026-11-22",
   "last_verified": "2026-11-22",
   "in_scope": true
+ },
+ {
+  "id": "us-2026-gf-amendment",
+  "date": "2026-10-14",
+  "precision": "day",
+  "jurisdiction": "United States",
+  "region": "North America",
+  "title": "Commerce amends GlobalFoundries CHIPS award to steer up to $955M toward silicon photonics and other technologies",
+  "type": "Funding & incentives",
+  "actor": "Government",
+  "tech": [
+   "Silicon photonics",
+   "Semiconductors (incl. photonics)"
+  ],
+  "status": "Awarded / implemented",
+  "scope": "Broader (photonics included)",
+  "amount": 955,
+  "currency": "USD",
+  "amount_note": "Up to $955M reallocated within the existing award; the total award does not increase",
+  "summary": "Amendment to GlobalFoundries' CHIPS incentive award, alongside a $5bn capital commitment at Malta (New York) and Burlington (Vermont), aimed at technologies for communications infrastructure and data centres 'including silicon photonics'.",
+  "source": "NIST",
+  "url": "https://www.nist.gov/document/globalfoundries-amendment-chips-release",
+  "contained_in": "us-2022-chips-act",
+  "instrument_id": "us-chips-awards",
+  "added_on": "2026-12-01",
+  "last_verified": "2026-12-01",
+  "in_scope": true,
+  "short": null
+ },
+ {
+  "id": "jp-2026-tower-meti",
+  "date": "2026-07-14",
+  "precision": "day",
+  "jurisdiction": "Japan",
+  "region": "Asia-Pacific",
+  "title": "METI certifies Tower Semiconductor plan with up to ¥160bn for optical-communication chips",
+  "type": "Funding & incentives",
+  "actor": "Government",
+  "tech": [
+   "Optical comms & interconnects",
+   "Silicon photonics"
+  ],
+  "status": "Awarded / implemented",
+  "scope": "Photonics-specific",
+  "amount": 160000,
+  "currency": "JPY",
+  "amount_note": "Up to about ¥160bn subsidy for a roughly ¥600bn investment",
+  "summary": "Under the Economic Security Promotion Act, METI certified Tower's supply-assurance plan for optical-communication semiconductors at fabs in Toyama and Niigata, citing the deployment of photonics-electronics convergence technology.",
+  "source": "METI (minister's press conference)",
+  "url": "https://www.meti.go.jp/speeches/kaiken/2026/20260714001.html",
+  "instrument_id": "jp-pec",
+  "added_on": "2026-12-01",
+  "last_verified": "2026-12-01",
+  "in_scope": true,
+  "short": null
+ },
+ {
+  "id": "nl-2026-pixeurope-fab",
+  "date": "2026-03-09",
+  "precision": "day",
+  "jurisdiction": "Netherlands",
+  "region": "Europe",
+  "title": "Construction starts on the PIXEurope photonic-chip pilot fab in Eindhoven",
+  "type": "Programmes & infrastructure",
+  "actor": "Government",
+  "tech": [
+   "Integrated photonics / PICs"
+  ],
+  "status": "Awarded / implemented",
+  "scope": "Photonics-specific",
+  "amount": null,
+  "currency": null,
+  "amount_note": "€172M public funding for the Dutch part (€86M Economic Affairs, €66M Chips JU, €20M Defence). Not counted here: the Chips JU share and most of the Economic Affairs share were already committed in Nov 2024 (see the Dutch and EU PIXEurope entries)",
+  "summary": "The economic affairs minister started construction of the pilot factory for photonic chips, the Dutch part of the EU PIXEurope pilot line.",
+  "source": "Rijksoverheid",
+  "url": "https://rijksoverheid.nl/actueel/nieuws/2026/03/09/minister-herbert-geeft-startsein-voor-bouw-proeffabriek-fotonische-chips",
+  "instrument_id": "pixeurope",
+  "added_on": "2026-12-01",
+  "last_verified": "2026-12-01",
+  "in_scope": true,
+  "short": null
+ },
+ {
+  "id": "de-2023-quantum-action-plan",
+  "date": "2023-04-26",
+  "precision": "day",
+  "jurisdiction": "Germany",
+  "region": "Europe",
+  "title": "Cabinet adopts the federal action plan for quantum technologies (about €3bn)",
+  "type": "Strategy & roadmap",
+  "actor": "Government",
+  "tech": [
+   "Quantum photonics",
+   "Lasers, LiDAR & sensing"
+  ],
+  "status": "In force / adopted",
+  "scope": "Broader (photonics included)",
+  "amount": 3000,
+  "currency": "EUR",
+  "amount_note": "About €3bn for 2023–26: €2.18bn in federal ministries' budgets plus over €850M from federally co-funded science organisations (federal government, 26 Apr 2023)",
+  "summary": "The 'Handlungskonzept Quantentechnologien' sets federal quantum goals to 2026, including photonic and optoelectronic key components for sensing, navigation and communication, such as micro-integrated lasers.",
+  "source": "Bundestag Drucksache 20/6610 (official text)",
+  "url": "https://dserver.bundestag.de/btd/20/066/2006610.pdf",
+  "added_on": "2026-12-01",
+  "last_verified": "2026-12-01",
+  "in_scope": true,
+  "short": null
+ },
+ {
+  "id": "de-2021-qpic1",
+  "date": "2021-09-29",
+  "precision": "day",
+  "jurisdiction": "Germany",
+  "region": "Europe",
+  "title": "BMBF funds QPIC-1, a photonic integrated quantum computer on lithium niobate",
+  "type": "Funding & incentives",
+  "actor": "Government",
+  "tech": [
+   "Quantum photonics",
+   "Integrated photonics / PICs"
+  ],
+  "status": "Awarded / implemented",
+  "scope": "Photonics-specific",
+  "amount": 15.3,
+  "currency": "EUR",
+  "amount_note": "€15.3M for QPIC-1, under a quantum-computing funding guideline of about €110M",
+  "summary": "TUM-led consortium building a photonic integrated quantum computer on lithium niobate; the last of eight projects under the research ministry's quantum-computer guideline, it ran from September 2021 to August 2025.",
+  "source": "Federal Ministry of Research (BMBF, now BMFTR)",
+  "url": "https://www.bmftr.bund.de/SharedDocs/Pressemitteilungen/DE/2021/09/290921-Quantencomputer.html",
+  "added_on": "2026-12-01",
+  "last_verified": "2026-12-01",
+  "in_scope": true,
+  "short": null
+ },
+ {
+  "id": "de-2026-ipcei-ast",
+  "date": "2026-03-19",
+  "precision": "day",
+  "jurisdiction": "Germany",
+  "region": "Europe",
+  "title": "38 German projects selected for the IPCEI on Advanced Semiconductor Technologies",
+  "type": "Funding & incentives",
+  "actor": "Government",
+  "tech": [
+   "Integrated photonics / PICs",
+   "Semiconductors (incl. photonics)"
+  ],
+  "status": "Announced",
+  "scope": "Broader (photonics included)",
+  "amount": 3000,
+  "currency": "EUR",
+  "amount_note": "More than €3bn federal funding planned; 14 projects submitted to the Commission for preliminary review on 1 Jul 2026; no EU state-aid approval yet",
+  "summary": "The economy ministry selected 38 German projects for the European semiconductor IPCEI, whose technology areas include photonic integrated circuits.",
+  "source": "Federal Ministry for Economic Affairs and Energy",
+  "url": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/03/20260319-ipcei-halbleiter-38-deutsche-projekte-fuer-europaeisches-schluesselprogramm-ausgewaehlt.html",
+  "added_on": "2026-12-01",
+  "last_verified": "2026-12-01",
+  "in_scope": true,
+  "short": null
+ },
+ {
+  "id": "de-2026-htad-quantum-roadmap",
+  "date": "2026-05-20",
+  "precision": "day",
+  "jurisdiction": "Germany",
+  "region": "Europe",
+  "title": "Hightech Agenda quantum roadmap puts photonics at the centre",
+  "type": "Strategy & roadmap",
+  "actor": "Government",
+  "tech": [
+   "Quantum photonics",
+   "Photonics (broad)"
+  ],
+  "status": "In force / adopted",
+  "scope": "Broader (photonics included)",
+  "amount": null,
+  "currency": null,
+  "amount_note": null,
+  "summary": "Quantum Technologies Roadmap 1.0 of the Hightech Agenda Deutschland, presented by the federal cabinet on 20 May 2026 as the start of implementation, puts photonics at the centre as a key technology for quantum computing and communication and lists it among the base technologies for measures.",
+  "source": "Hightech Agenda Deutschland (federal government)",
+  "url": "https://hightech-agenda-deutschland.de/fileadmin/Redaktion/Media_Kit/Roadmaps_PDF/HTAD-Roadmap1.0_Quantentechnologie.pdf",
+  "added_on": "2026-12-01",
+  "last_verified": "2026-12-01",
+  "in_scope": true,
+  "short": null
+ },
+ {
+  "id": "fr-2021-quantum-strategy",
+  "date": "2021-01-21",
+  "precision": "day",
+  "jurisdiction": "France",
+  "region": "Europe",
+  "title": "National quantum technologies strategy launched (€1.8bn, 2021–25)",
+  "type": "Strategy & roadmap",
+  "actor": "Government",
+  "tech": [
+   "Quantum photonics",
+   "Lasers, LiDAR & sensing"
+  ],
+  "status": "In force / adopted",
+  "scope": "Broader (photonics included)",
+  "amount": 1815,
+  "currency": "EUR",
+  "amount_note": "€1.815bn public and private over 2021–25, about €1bn of it from the state",
+  "summary": "Five-year plan covering quantum computing, sensing and communications; it aims to develop quantum photonic components for communication networks and, among enabling technologies, new lasers.",
+  "source": "French government (press kit)",
+  "url": "https://info.gouv.fr/upload/media/organization/0001/01/sites_default_files_contenu_piece-jointe_2021_01_dossier_de_presse_quantique_vfinale.pdf",
+  "instrument_id": "fr-quantum",
+  "added_on": "2026-12-01",
+  "last_verified": "2026-12-01",
+  "in_scope": true,
+  "short": null
+ },
+ {
+  "id": "fr-2022-pepr-electronique",
+  "date": "2022-09-01",
+  "precision": "day",
+  "jurisdiction": "France",
+  "region": "Europe",
+  "title": "France 2030 launches PEPR Électronique research programme, including integrated photonics",
+  "type": "Programmes & infrastructure",
+  "actor": "Government",
+  "tech": [
+   "Integrated photonics / PICs",
+   "Semiconductors (incl. photonics)"
+  ],
+  "status": "Awarded / implemented",
+  "scope": "Broader (photonics included)",
+  "amount": 86,
+  "currency": "EUR",
+  "amount_note": "€86M over five years",
+  "summary": "Priority research programme run by ANR and co-led by CNRS and CEA; its topics include frequency conversion in integrated photonics and electronic–photonic convergence for RF.",
+  "source": "ANR",
+  "url": "https://anr.fr/fr/france-2030/programmes-et-equipements-prioritaires-de-recherche-pepr/electronique/",
+  "added_on": "2026-12-01",
+  "last_verified": "2026-12-01",
+  "in_scope": true,
+  "short": null
  }
 ]
