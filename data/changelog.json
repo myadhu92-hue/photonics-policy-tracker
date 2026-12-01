@@ -1,6 +1,10 @@
 {
  "rows": [
   {
+   "date": "2026-12-01",
+   "change": "Fortnightly update. The EU Quantum Act is now a formal proposal: the Commission adopted COM(2026) 965 on 25 Nov 2026 (the entry for the leaked draft is re-dated, re-sourced and moved from Reported to Proposed). Added nine entries: Germany's 2023 quantum action plan, its funding for the QPIC-1 photonic quantum computer (2021), the 38 German projects selected for the semiconductor IPCEI (March 2026) and the Hightech Agenda quantum roadmap (May 2026); France's 2021 national quantum strategy and the PEPR Électronique research programme (2022); construction start of the PIXEurope photonic-chip pilot fab in Eindhoven (March 2026); Japan's certification of Tower Semiconductor's optical-chip plan (July 2026); and the October 2026 amendment of GlobalFoundries' CHIPS award toward silicon photonics. Corrected: China's Export Control Law re-sourced and no longer described as the legal basis for the gallium and germanium controls; Australia's quantum demonstrator programme figure is A$35.9M; Canada's FABrIC May 2026 round no longer said to cover optical interconnects. Notes updated on the SAFE LiDAR Act, Chips Act 2.0 and the Canadian Photonics Fabrication Centre spin-off."
+  },
+  {
    "date": "2026-11-28",
    "change": "Date check on China's pause of its ban on US-bound gallium, germanium and antimony exports, due to end on 27 Nov 2026. MOFCOM Announcement No. 59 of 2026, published 24 Nov, keeps the US-specific clause of Announcement No. 46 of 2024 suspended from 28 Nov 2026 to 27 Jan 2027. Added as its own entry; the November 2025 pause and the December 2024 ban entries now point to it, and the next date to watch is 27 Jan 2027."
   },
