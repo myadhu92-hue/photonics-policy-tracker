@@ -7,7 +7,7 @@ One line per update: how much was checked, what was found and what changed. What
 | 2026-11-20 (full re-check) | 109 | 0 new | 0 | 33 | 5 | pending |
 | 2026-11-22 (advice and advocacy) | — | 21 | 11 | — | — | pending |
 | 2026-11-28 (Ga/Ge/Sb watch date) | 3 | 1 | 1 | 2 | 0 | pending |
-| 2026-12-01 (fortnightly; deep dive Germany and France) | 34 | 21 | 9 | 9 | 0 | pending |
+| 2026-12-01 (fortnightly; deep dive Germany and France) | 34 | 21 | 9 | 9 | 1 | pending |
 
 ## 2026-11-22: advice and advocacy
 
@@ -34,7 +34,7 @@ Ga/Ge/Sb pause (ends 27 Nov 2026): searched again on 22 Nov; no extension or rep
 
 The pause on clause 2 of MOFCOM Announcement No. 46 of 2024 was due to end on 27 Nov 2026. MOFCOM Announcement No. 59 of 2026 (signed 23 Nov, published 24 Nov) continues it from 28 Nov 2026 to 27 Jan 2027. Added cn-2026-ga-ge-extension; updated cn-2025-ga-ge-suspension and cn-2024-us-ban. Official text read on MOFCOM's aqygzj.mofcom.gov.cn copy; the www.mofcom.gov.cn copy did not load. Old data assets of 22 Nov could not be deleted in this run and are still in the tracker's asset store.
 
-## 2026-12-01: fortnightly update (draft, awaiting owner approval; PR #1)
+## 2026-12-01: fortnightly update (published after owner approval; PR #1)
 
 Searches: about 150 web searches and 150 page fetches across watch dates, the 20 open rows, the 10 oldest-verified rows, the fixed search list (government and advice/advocacy) and the Germany/France deep dive (rotation item a; next is b, China's provincial optical-chip plans).
 
@@ -53,3 +53,5 @@ Held, for the owner or a later update:
 Rejected: NIST CHIPS awards to Atom Computing, Diraq and GF's quantum foundry, and the 22 Oct letters of intent (no photonics in the text); BIS entity listings of 25 Nov; USCC 2026 report; USTR Section 301 recommendations; EU Chip Design Platform; EESC Chips Act opinion; MOFCOM Announcements 62 and 63 of 2026; Germany's 2020 microelectronics programme, PEPR Quantique and PROQCIMA (no photonics in official text).
 
 Owner decision (1 Dec): au-2024-psiquantum stays in scope as photonics-specific, with PsiQuantum treated as a photonics company, although the joint release itself does not say photonic. Still open for the owner: ca-2026-xanadu: no signed agreement found, so "Awarded" may be generous. au-2024-qld-quantum awards were subject to grant agreements. ca-2023-nqs and the Singapore EDB page could not be opened.
+
+Final pass before publishing (owner asked for it): all 17 new and changed rows re-opened against their sources by an independent check. Fixed: cn-2020-export-control-law moved out of scope (its text, as sourced, names neither photonics nor gallium or germanium); us-2025-safe-lidar NDAA text was submitted to the Rules Committee but not made in order (not "offered"); eu-2026-quantum-act-draft summary (photonics phrase is about EU strengths; the Act itself sets up the Sovereign Tech Equity Fund; authorised third-country suppliers also allowed); eu-2026-chips-act-2 cites ST 13545/26, unverified rapporteur date removed; nl-2026-pixeurope-fab amount left uncounted to avoid double counting with the 2024 PIXEurope entries; de-2021-qpic1 was the last of eight projects (ran Sep 2021 to Aug 2025), not one of the first; de-2026-htad-quantum-roadmap "presented", not "adopted"; fr-2021-quantum-strategy and smaller wording fixes. ca-2026-xanadu left unchanged (no owner decision). Published 1 Dec 2026; the old 22 Nov and 28 Nov assets are deleted.
