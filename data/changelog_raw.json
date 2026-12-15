@@ -1,5 +1,9 @@
 [
  {
+  "date": "2026-12-15",
+  "change": "Fortnightly update. Added five entries: the final CHIPS award of up to $300M for GlobalFoundries' U.S. Photonics Technology Center (9 Dec 2026); a US rule in force from 15 Dec that requires export licences worldwide for ultra-stable optical cavities and the mirrors and lasers in them; the MATCH Act, a US bill to widen controls on immersion DUV lithography machines (introduced in April 2026, missed earlier); the UK's £140M ProQure awards to eleven quantum computer developers, including photonic firms Aegiq and ORCA Computing, still subject to contract; and China's plan to 2030 for next-generation communications networks (dated 17 Nov, missed in the last update). Updated: the July 2026 CHIPS letters of intent no longer count GlobalFoundries' $300M, which moves to the final award; Germany's semiconductor IPCEI figures are now 35 projects and up to €3.8bn; notes on the reported FCC transceiver ban, the EU Chips Act 2.0 and the UK photonics roadmap. Corrected: Photonics21's 'New Horizons' roadmap re-dated from November to December 2020, and the National Photonics Initiative's July 2020 entry trimmed to what its release says. Two entries that are out of scope were also updated: the US Connected Vehicle Security Act, passed by the House on 9 Dec, and the FY2021 NDAA."
+ },
+ {
   "date": "2026-11-28",
   "change": "Date check on China's pause of its ban on US-bound gallium, germanium and antimony exports, due to end on 27 Nov 2026. MOFCOM Announcement No. 59 of 2026, published 24 Nov, keeps the US-specific clause of Announcement No. 46 of 2024 suspended from 28 Nov 2026 to 27 Jan 2027. Added as its own entry; the November 2025 pause and the December 2024 ban entries now point to it, and the next date to watch is 27 Jan 2027."
  },
