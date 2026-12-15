@@ -12,7 +12,9 @@ Data lives in two files the page reads: `data/policies.json` (one row per develo
 
 ## The rules every row must meet
 
-**Scope (the Broader test).** A photonics-specific measure is in. A broader semiconductor, quantum or critical-materials measure is in only if its official text names photonics, optics, lasers or LiDAR, photonic chips (PICs), indium phosphide, gallium or germanium. A row that fails stays in the data with `in_scope: false` and an `excluded_reason`; it is left off the page, the charts and the CSV.
+**Scope (the Broader test).** A photonics-specific measure is in. A broader semiconductor, quantum or critical-materials measure is in only if its official text names photonics, optics, lithography, lasers or LiDAR, photonic chips (PICs), indium phosphide, gallium or germanium. A row that fails stays in the data with `in_scope: false` and an `excluded_reason`; it is left off the page, the charts and the CSV.
+
+**State and provincial measures (owner decision, 15 Dec 2026).** In, for any country, if the measure is photonics-specific or gives an amount for photonics, and its official text has been read. City-level measures and regional advocacy stay out. Coverage is selective, and the page says so. Lithography was added to the scope words on the same date.
 
 **Status = status as of `last_verified`.**
 

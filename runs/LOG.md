@@ -8,6 +8,7 @@ One line per update: how much was checked, what was found and what changed. What
 | 2026-11-22 (advice and advocacy) | — | 21 | 11 | — | — | pending |
 | 2026-11-28 (Ga/Ge/Sb watch date) | 3 | 1 | 1 | 2 | 0 | pending |
 | 2026-12-01 (fortnightly; deep dive Germany and France) | 34 | 21 | 9 | 9 | 1 | pending |
+| 2026-12-15 (fortnightly; deep dive China's provincial plans) | 13 re-dated | 13 | 6 | 9 | 0 | pending |
 
 ## 2026-11-22: advice and advocacy
 
@@ -55,3 +56,37 @@ Rejected: NIST CHIPS awards to Atom Computing, Diraq and GF's quantum foundry, a
 Owner decision (1 Dec): au-2024-psiquantum stays in scope as photonics-specific, with PsiQuantum treated as a photonics company, although the joint release itself does not say photonic. Still open for the owner: ca-2026-xanadu: no signed agreement found, so "Awarded" may be generous. au-2024-qld-quantum awards were subject to grant agreements. ca-2023-nqs and the Singapore EDB page could not be opened.
 
 Final pass before publishing (owner asked for it): all 17 new and changed rows re-opened against their sources by an independent check. Fixed: cn-2020-export-control-law moved out of scope (its text, as sourced, names neither photonics nor gallium or germanium); us-2025-safe-lidar NDAA text was submitted to the Rules Committee but not made in order (not "offered"); eu-2026-quantum-act-draft summary (photonics phrase is about EU strengths; the Act itself sets up the Sovereign Tech Equity Fund; authorised third-country suppliers also allowed); eu-2026-chips-act-2 cites ST 13545/26, unverified rapporteur date removed; nl-2026-pixeurope-fab amount left uncounted to avoid double counting with the 2024 PIXEurope entries; de-2021-qpic1 was the last of eight projects (ran Sep 2021 to Aug 2025), not one of the first; de-2026-htad-quantum-roadmap "presented", not "adopted"; fr-2021-quantum-strategy and smaller wording fixes. ca-2026-xanadu left unchanged (no owner decision). Published 1 Dec 2026; the old 22 Nov and 28 Nov assets are deleted.
+
+## 2026-12-15: fortnightly update (published after owner approval; PR #2)
+
+Searches run: 44 web searches and 56 page fetches, which is the limit of 100 web calls for an unattended run. 18 of the fetches returned nothing usable. Covered: watch dates, open rows, the 10 oldest-verified rows, the search list in part (see below) and the deep dive on China's provincial optical-chip plans (rotation item b; next is c, South Korea).
+
+Candidates found: 13. Added (6): cn-2024-guangdong-optical-chips (after the owner's scope decision below), us-2026-gf-photonics-center, us-2026-bis-optical-cavities, us-2026-match-act, uk-2026-proqure, cn-2026-next-gen-network. Changed (9): us-2026-chips-loi, us-2026-transceiver-ban, de-2026-ipcei-ast, eu-2026-chips-act-2, uk-2026-roadmap, us-2020-npi-approps, eu-2020-p21-roadmap, and two out-of-scope rows, us-2026-cvsa and us-2021-ndaa-chips.
+
+`last_verified` was moved only on rows whose source, or a newer page about them, was opened (13 existing rows). The other open rows were searched for and no change was found, but their sources were not re-opened, so they keep their 1 Dec date. This includes the Ga/Ge/Sb, SAFE LiDAR, National Quantum Initiative, Quantum Act, Coherent, Singapore, Canada, India and Taiwan rows. jp-2026-imec-hokkaido had no search of its own.
+
+Not confirmed among the 10 oldest rows, so left at 20 Nov:
+- cn-2021-14th-fyp: source page could not be opened.
+- cn-2021-dual-gigabit: the linked page could not be opened. MIIT's Q&A on gov.cn confirms the 20+ and 100+ gigabit-city targets, not the 200 million and 400 million household figures.
+- nl-2022-photondelta: the linked article (18 Apr 2022) confirms €1.1bn, €470M, six years and 100,000+ wafers, but not the 14 Apr date, €471.2M, or the indium phosphide and silicon nitride detail.
+
+Deep dive. State and provincial measures were out of scope in README.md until the owner's decision below; Guangdong was then added.
+- Guangdong optical-chip action plan 2024–2030 (粤办函〔2024〕289号, signed 29 Sep 2024, published Oct 2024): text read. By 2030 it wants 10+ core technology breakthroughs, 10+ flagship products, 10+ leading firms, about 10 innovation platforms and a new cluster at the ¥100bn scale. Names silicon photonics, indium phosphide, thin-film lithium niobate, co-packaged optics and LiDAR chips. No budget. Added: https://new.tzxm.gov.cn/zckd/cyzc/202410/t20241028_1394026.shtml
+- Shanghai measures on frontier technology and future industries (沪府办规〔2025〕8号, in force 26 Sep 2025 to 25 Sep 2030): official text read; one mention of silicon-based optoelectronics.
+- Hubei 'World Optics Valley' action plan (Sep 2023): only news coverage read; names silicon photonics, optical communications and lasers.
+- Shaanxi 'Chasing Light' photonics plan and Suzhou's photonics policies: no official text opened.
+
+Other candidates held or rejected:
+- UK "British AI hardware pioneers" package, over £140M: seen in search results only, not opened. Check first next time.
+- Peter Wennink's letter to the Dutch prime minister (11 Dec 2026): names photonics, but no specific photonics ask seen; not opened.
+- QuIC "Scaling the European Quantum Industry" (Oct 2026): lists lasers and photonic components as strengths, no photonics ask found; only the first part was read in full.
+
+Not covered for lack of web calls: Federal Register gallium, germanium and transceiver searches, Australia's and Queensland's own sites, NRC/ISED, MIC, SPECTARIS, Photonics France, techUK, UKTIN, the Korea Photonics Industry Association and the CAS Academic Divisions. Agence Europe's report on the Council's Chips Act 2.0 text did not load.
+
+Owner decisions (15 Dec):
+- State and provincial measures are in scope, for any country, if photonics-specific or with an amount for photonics, once the official text has been read. Shanghai (one mention) stays out. Hubei and Shaanxi wait for their official texts. Scotland, New York, Bavaria and similar have not been searched systematically.
+- Lithography is now one of the scope words, so us-2026-match-act is in on the same rule as the DUV rows.
+
+Final pass before publishing (owner asked for it): the new rows and the sources behind the changed rows were opened again. No figure, date or status was wrong. Wording tightened: the BIS rule controls only certain high-precision mirrors and lasers, not all; ProQure's Sivers, IQE and National Epitaxy Facility are named as supply chain, not awardees; the 14 German IPCEI projects are not described as a subset of the 35. The Chips Act 2.0 watch note now cites a Council notice (CM 5401/26 REV 1) instead of a press report. The contents pages of H.R. 11244 list Sec. 10323, 'Multilateral alignment of controls on semiconductor manufacturing equipment'; its body was not in the copy read, so the entry does not describe it. A House vote on the bill was scheduled for later on 15 Dec: check the result first next time.
+
+Still open: uk-2026-proqure is 'Announced' because awards are subject to final contracts. The GlobalFoundries release does not mention the July letter of intent; the link is inferred from the same recipient, purpose and maximum amount.
