@@ -88,7 +88,7 @@ rows.sort(key=lambda x: (x["date"], x["id"]))
 n_in = sum(r["in_scope"] for r in rows)
 meta = [
     {"label": "What this is", "value": "A hand-compiled list of photonics policy developments since January 2020. Each row links to its source and was checked against it on the date in last_verified."},
-    {"label": "Coverage", "value": f"{n_in} developments in scope, national and EU level, in North America, Europe and Asia-Pacific; selective, not exhaustive. {len(rows) - n_in} rows are kept but marked out of scope (in_scope = false) because their official text does not name photonics, optics, lasers or LiDAR, photonic chips, indium phosphide, gallium or germanium."},
+    {"label": "Coverage", "value": f"{n_in} developments in scope, national and EU level plus some state and provincial measures, in North America, Europe and Asia-Pacific; selective, not exhaustive. {len(rows) - n_in} rows are kept but marked out of scope (in_scope = false) because their official text does not name photonics, optics, lithography, lasers or LiDAR, photonic chips, indium phosphide, gallium or germanium."},
     {"label": "Status", "value": "Status as of last_verified: a final award is 'Awarded / implemented'; a letter of intent or budget announcement is 'Announced'; a formally tabled bill or proposal is 'Proposed / pending'; a press report or leak is 'Reported'."},
     {"label": "Amounts", "value": "amount_local_m and photonics_amount_local_m are millions in the original currency. contained_in names a row whose headline amount already includes this one."},
     {"label": "Dates", "value": "Rows with date_precision = month carry the 1st of the month."},
