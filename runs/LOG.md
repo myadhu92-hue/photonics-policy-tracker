@@ -92,7 +92,7 @@ Final pass before publishing (owner asked for it): the new rows and the sources 
 
 Still open: uk-2026-proqure is 'Announced' because awards are subject to final contracts. The GlobalFoundries release does not mention the July letter of intent; the link is inferred from the same recipient, purpose and maximum amount.
 
-## 2027-01-01: fortnightly update (awaiting owner approval; branch update-2027-01-01)
+## 2027-01-01: fortnightly update (published after owner approval; PR #3)
 
 Searches run: about 190 web calls in all (searches and page fetches), mostly by five parallel research passes (US, China, Europe/UK, rest of Asia-Pacific and advocacy, South Korea deep dive) plus one check of official pages. Several fetches to sites not opened before were refused for want of an approval no one was there to give: La Moncloa, the BMFTR, electrooptics.com, SPECTARIS, Photonics21, photonicsuk.org, congress.gov, the Federal Register, gov.cn, dst.gov.in, the ISED strategy page and the Taipei Times. Deep dive: South Korea (rotation item c; next is a, Germany and France).
 
@@ -111,3 +111,4 @@ Held or rejected:
 - Not covered: Australia and Queensland, Germany, France and Spain measures, Select Committee on the CCP, NPI/SPIE/Optica in depth; Part B re-checks for es-2022-perte-chip, de-2022-quantum-systems, eu-2022-epic-pic-strategy, de-2022-photonics-germany and eu-2023-sria (pages blocked).
 
 Final pass before publishing (owner asked for it): the 12 new and changed entries were opened again by an independent check (CNA, etnews, EDB, People's Daily, PIB, the enrolled S. 6088, EY, The Paper). Fixed: the BIS comment deadline (13 Feb 2027, not 16 Feb). Wording fixed: Taiwan's 30%→50% is the global share of its silicon-photonics industry, and the goals are the ministry's; the Korean asks came from industry speakers at a KAPID-organised seminar, not from KAPID alone, and the English association name is not on the page; S. 6088 no longer names the AI OVERWATCH Act (not in the part of the text read), and its 150-day rule covers US-made equipment; MOFCOM's 'implementation plans' phrase removed (not in the cited source); the dual-gigabit 5G target added; the NQM range is '2,000 km within India'. Left as is: PhotonDelta (€266.6M vs €470M), for the owner.
+Published 1 Jan 2027: new data assets uploaded, datasets/policies and datasets/changelog updated (version 8), old 15 Dec assets deleted, docs/ rebuilt. Public copy checked in a local browser: Last updated 1 Jan 2027, no stale notice, next deadline 2 Jan (S. 6088), no console errors.
