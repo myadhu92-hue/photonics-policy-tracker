@@ -9,7 +9,7 @@ One line per update: how much was checked, what was found and what changed. What
 | 2026-11-28 (Ga/Ge/Sb watch date) | 3 | 1 | 1 | 2 | 0 | pending |
 | 2026-12-01 (fortnightly; deep dive Germany and France) | 34 | 21 | 9 | 9 | 1 | pending |
 | 2026-12-15 (fortnightly; deep dive China's provincial plans) | 13 re-dated | 13 | 6 | 9 | 0 | pending |
-| 2027-01-01 (fortnightly; deep dive South Korea) | 11 re-dated | 17 | 4 | 8 | 0 | pending |
+| 2027-01-01 (fortnightly; deep dive South Korea) | 11 re-dated | 17 | 4 | 9 | 0 | pending |
 
 ## 2026-11-22: advice and advocacy
 
@@ -96,12 +96,12 @@ Still open: uk-2026-proqure is 'Announced' because awards are subject to final c
 
 Searches run: about 190 web calls in all (searches and page fetches), mostly by five parallel research passes (US, China, Europe/UK, rest of Asia-Pacific and advocacy, South Korea deep dive) plus one check of official pages. Several fetches to sites not opened before were refused for want of an approval no one was there to give: La Moncloa, the BMFTR, electrooptics.com, SPECTARIS, Photonics21, photonicsuk.org, congress.gov, the Federal Register, gov.cn, dst.gov.in, the ISED strategy page and the Taipei Times. Deep dive: South Korea (rotation item c; next is a, Germany and France).
 
-Candidates found: 17. Added (4): us-2026-ecma, tw-2026-moea-siph, sg-2026-lam-astar, kr-2026-kapid-defence. Changed (8): us-2026-match-act, cn-2026-truce-extension, uk-2026-roadmap, eu-2026-chips-act-2, kr-2026-gwangju-cpo, cn-2021-14th-fyp, cn-2021-dual-gigabit, in-2023-nqm; ca-2023-nqs, tw-2025-ndc-shield and kr-2026-optical-computing re-verified without change.
+Candidates found: 17. Added (4): us-2026-ecma, tw-2026-moea-siph, sg-2026-lam-astar, kr-2026-kapid-defence. Changed (9): us-2026-bis-optical-cavities, us-2026-match-act, cn-2026-truce-extension, uk-2026-roadmap, eu-2026-chips-act-2, kr-2026-gwangju-cpo, cn-2021-14th-fyp, cn-2021-dual-gigabit, in-2023-nqm; ca-2023-nqs, tw-2025-ndc-shield and kr-2026-optical-computing re-verified without change.
 
 Watch dates: the FY2027 NDAA (H.R. 11244) failed in the House on 16 Dec (205–216 under suspension) and cloture failed in the Senate on 20 Dec; neither the SAFE LiDAR Act nor the NQI reauthorisation passed (aggregator sources; congress.gov would not load), so both lapse on 3 Jan: mark them at the next update. S. 6088 carries the MATCH text (enrolled bill, Sec. 3, read); enactment on 2 Jan is from a law firm (AFS, 30 Dec) and must be confirmed. EO 14415 (out of scope) reached its 1 Jan date; no implementation news read. Truce: extension to 10 Jul 2027 from press reports of MOFCOM's 24 Dec statement (the MOFCOM page blocked fetching); check aqygzj.mofcom.gov.cn for the notice extending No. 58 before 10 Jan. Ga/Ge/Sb pause (No. 59, to 27 Jan): no extension yet. The Ga/Ge/Sb, FCC and Section 232 rows were searched but their sources not re-opened, so they keep their 1 Dec or 15 Dec dates; re-check within 7 days before sharing the page with anyone new.
 
 Held or rejected:
-- BIS quantum/optical-cavities rule: EY gives the comment deadline as 13 Feb 2027; the entry says 16 Feb. Federal Register page would not load. Check.
+- BIS optical-cavities rule: comment deadline corrected to 13 Feb 2027 (EY body and key dates; 60 days after 15 Dec). Federal Register page would not load.
 - nl-2022-photondelta: Rijksoverheid (21 Oct 2022) says the cabinet granted €266.6M to PhotonDelta, not the €470M in the entry; the April 2022 figures were not confirmed from an official page. Left unverified for the owner.
 - UK 'AI hardware pioneers' (£146.8M Advanced Market Commitment to Fractile, OLIX and Lumai, 6 Dec): the official release names no photonics term. Rejected.
 - White House National Security S&T Strategy (Aug 2026), reported to list integrated photonics as a technology of concern: press only; open the White House text next time.
@@ -109,3 +109,5 @@ Held or rejected:
 - Korea: MOTIE's 2019 photonics-convergence plan (30 Dec 2019, before the 2020 window); the joint 2024 AI-semiconductor initiative (one mention of optical packaging; owner to decide); MSIT's 2027 ICT R&D plan (names optical communications only within a wider block, press only); KAIST-led ₩9bn optical-computing project under kr-2026-optical-computing (company release only). No official MSIT release for the 14 Jan 2026 plan found; eToday confirms the project name.
 - QuIC's Quantum Act paper (14 Dec): no photonics ask. India CPPICS Phase II: PIB (24 Apr 2026) mentions a 'next phase' but no amount; stays Reported. A*STAR–GlobalFoundries agreement: no signing found.
 - Not covered: Australia and Queensland, Germany, France and Spain measures, Select Committee on the CCP, NPI/SPIE/Optica in depth; Part B re-checks for es-2022-perte-chip, de-2022-quantum-systems, eu-2022-epic-pic-strategy, de-2022-photonics-germany and eu-2023-sria (pages blocked).
+
+Final pass before publishing (owner asked for it): the 12 new and changed entries were opened again by an independent check (CNA, etnews, EDB, People's Daily, PIB, the enrolled S. 6088, EY, The Paper). Fixed: the BIS comment deadline (13 Feb 2027, not 16 Feb). Wording fixed: Taiwan's 30%→50% is the global share of its silicon-photonics industry, and the goals are the ministry's; the Korean asks came from industry speakers at a KAPID-organised seminar, not from KAPID alone, and the English association name is not on the page; S. 6088 no longer names the AI OVERWATCH Act (not in the part of the text read), and its 150-day rule covers US-made equipment; MOFCOM's 'implementation plans' phrase removed (not in the cited source); the dual-gigabit 5G target added; the NQM range is '2,000 km within India'. Left as is: PhotonDelta (€266.6M vs €470M), for the owner.
