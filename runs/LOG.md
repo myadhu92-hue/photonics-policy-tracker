@@ -9,7 +9,7 @@ One line per update: how much was checked, what was found and what changed. What
 | 2026-11-28 (Ga/Ge/Sb watch date) | 3 | 1 | 1 | 2 | 0 | pending |
 | 2026-12-01 (fortnightly; deep dive Germany and France) | 34 | 21 | 9 | 9 | 1 | pending |
 | 2026-12-15 (fortnightly; deep dive China's provincial plans) | 13 re-dated | 13 | 6 | 9 | 0 | pending |
-| 2027-01-01 (fortnightly; deep dive South Korea) | 13 re-dated | 17 | 4 | 9 | 0 | pending |
+| 2027-01-01 (fortnightly; deep dive South Korea) | 11 re-dated | 17 | 4 | 8 | 0 | pending |
 
 ## 2026-11-22: advice and advocacy
 
@@ -96,7 +96,7 @@ Still open: uk-2026-proqure is 'Announced' because awards are subject to final c
 
 Searches run: about 190 web calls in all (searches and page fetches), mostly by five parallel research passes (US, China, Europe/UK, rest of Asia-Pacific and advocacy, South Korea deep dive) plus one check of official pages. Several fetches to sites not opened before were refused for want of an approval no one was there to give: La Moncloa, the BMFTR, electrooptics.com, SPECTARIS, Photonics21, photonicsuk.org, congress.gov, the Federal Register, gov.cn, dst.gov.in, the ISED strategy page and the Taipei Times. Deep dive: South Korea (rotation item c; next is a, Germany and France).
 
-Candidates found: 17. Added (4): us-2026-ecma, tw-2026-moea-siph, sg-2026-lam-astar, kr-2026-kapid-defence. Changed (9): us-2026-match-act, cn-2026-truce-extension, uk-2026-roadmap, eu-2026-chips-act-2, kr-2026-gwangju-cpo, cn-2021-14th-fyp, cn-2021-dual-gigabit, in-2023-nqm; ca-2023-nqs, tw-2025-ndc-shield and kr-2026-optical-computing re-verified without change.
+Candidates found: 17. Added (4): us-2026-ecma, tw-2026-moea-siph, sg-2026-lam-astar, kr-2026-kapid-defence. Changed (8): us-2026-match-act, cn-2026-truce-extension, uk-2026-roadmap, eu-2026-chips-act-2, kr-2026-gwangju-cpo, cn-2021-14th-fyp, cn-2021-dual-gigabit, in-2023-nqm; ca-2023-nqs, tw-2025-ndc-shield and kr-2026-optical-computing re-verified without change.
 
 Watch dates: the FY2027 NDAA (H.R. 11244) failed in the House on 16 Dec (205–216 under suspension) and cloture failed in the Senate on 20 Dec; neither the SAFE LiDAR Act nor the NQI reauthorisation passed (aggregator sources; congress.gov would not load), so both lapse on 3 Jan: mark them at the next update. S. 6088 carries the MATCH text (enrolled bill, Sec. 3, read); enactment on 2 Jan is from a law firm (AFS, 30 Dec) and must be confirmed. EO 14415 (out of scope) reached its 1 Jan date; no implementation news read. Truce: extension to 10 Jul 2027 from press reports of MOFCOM's 24 Dec statement (the MOFCOM page blocked fetching); check aqygzj.mofcom.gov.cn for the notice extending No. 58 before 10 Jan. Ga/Ge/Sb pause (No. 59, to 27 Jan): no extension yet. The Ga/Ge/Sb, FCC and Section 232 rows were searched but their sources not re-opened, so they keep their 1 Dec or 15 Dec dates; re-check within 7 days before sharing the page with anyone new.
 
