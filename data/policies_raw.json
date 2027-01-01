@@ -184,14 +184,16 @@
   "amount": null,
   "currency": null,
   "amount_note": null,
-  "summary": "Adopted by the National People's Congress in March 2021 from the Communist Party's October 2020 proposals. Calls for national laboratories in quantum information, photonics, micro- and nano-electronics and network communications, and lists integrated circuits and quantum information as frontier areas.",
+  "summary": "Adopted by the National People's Congress in March 2021 from the Communist Party's October 2020 proposals. Calls for national laboratories in areas including quantum information, photonics and micro-nano electronics, and network communications, and lists integrated circuits and quantum information among frontier areas for major national projects.",
   "source": "CSET (translation of the official text)",
   "url": "https://cset.georgetown.edu/publication/china-14th-five-year-plan/",
   "short": null,
   "instrument_id": "cn-fyp",
   "added_on": "2026-11-19",
-  "last_verified": "2026-11-20",
-  "in_scope": true
+  "last_verified": "2027-01-01",
+  "in_scope": true,
+  "changed_on": "2027-01-01",
+  "change_note": "Wording matched to the official text: 'photonics and micro-nano electronics' is one field."
  },
  {
   "id": "cn-2021-dual-gigabit",
@@ -210,13 +212,15 @@
   "amount": null,
   "currency": null,
   "amount_note": null,
-  "summary": "Set targets for gigabit fibre and 5G: fibre able to reach 200 million households and 20+ gigabit cities by end-2021, rising to 400 million households and 100 gigabit cities by end-2023, anchoring domestic demand for optical-communications equipment.",
-  "source": "IT Home (full text of the MIIT plan)",
-  "url": "https://www.ithome.com/0/542/153.htm",
+  "summary": "Set targets for gigabit fibre and 5G: fibre able to reach 200 million households and 20+ gigabit cities by end-2021 (with more than 600,000 new 5G base stations that year), rising to 400 million households and 100 gigabit cities by end-2023, anchoring domestic demand for optical-communications equipment.",
+  "source": "People's Daily Online",
+  "url": "https://finance.people.com.cn/n1/2021/0325/c1004-32060784.html",
   "short": null,
   "added_on": "2026-11-19",
-  "last_verified": "2026-11-20",
-  "in_scope": true
+  "last_verified": "2027-01-01",
+  "in_scope": true,
+  "changed_on": "2027-01-01",
+  "change_note": "Source changed to People's Daily Online; targets confirmed."
  },
  {
   "id": "eu-2021-photonics-partnership",
@@ -538,7 +542,7 @@
   "url": "https://ised-isde.canada.ca/site/national-quantum-strategy/en/canadas-national-quantum-strategy",
   "short": "Quantum Strategy (Canada)",
   "added_on": "2026-11-19",
-  "last_verified": "2026-11-20",
+  "last_verified": "2027-01-01",
   "in_scope": true
  },
  {
@@ -559,14 +563,14 @@
   ],
   "status": "In force / adopted",
   "scope": "Broader (photonics included)",
-  "summary": "Four thematic hubs (computing, communication, sensing & metrology, materials & devices); goals include single-photon and entangled-photon sources and satellite-based secure quantum communication between ground stations 2,000 km apart.",
-  "source": "Department of Science and Technology",
-  "url": "https://dst.gov.in/cabinet-approves-national-quantum-mission-scale-scientific-industrial-rd-quantum-technologies",
+  "summary": "Four thematic hubs (computing, communication, sensing & metrology, materials & devices); goals include single-photon and entangled-photon sources and satellite-based secure quantum communication between ground stations over a range of 2,000 km within India.",
+  "source": "Press Information Bureau (Cabinet decision)",
+  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1917888",
   "added_on": "2026-11-19",
-  "last_verified": "2026-11-20",
+  "last_verified": "2027-01-01",
   "in_scope": true,
-  "changed_on": "2026-11-20",
-  "change_note": "Quantum-communication goal reworded to match the Cabinet release (satellite links between ground stations 2,000 km apart)."
+  "changed_on": "2027-01-01",
+  "change_note": "Source changed to the PIB cabinet release; figures confirmed."
  },
  {
   "id": "eu-2023-sria",
@@ -1414,7 +1418,7 @@
   "short": null,
   "instrument_id": "tw-siph",
   "added_on": "2026-11-19",
-  "last_verified": "2026-12-01",
+  "last_verified": "2027-01-01",
   "in_scope": true
  },
  {
@@ -1988,7 +1992,7 @@
   "short": null,
   "instrument_id": "kr-optical",
   "added_on": "2026-11-19",
-  "last_verified": "2026-11-20",
+  "last_verified": "2027-01-01",
   "in_scope": true
  },
  {
@@ -2249,17 +2253,17 @@
   "amount": null,
   "currency": null,
   "amount_note": null,
-  "summary": "The Photonics Leadership Group and government partners invited the community to help draft the roadmap asked for by the CST: an online consultation, then an in-person workshop in May 2026. The PLG's outgoing chief executive wrote in autumn 2026 that the government would publish it 'this year'; none was found by mid-December 2026.",
+  "summary": "The Photonics Leadership Group and government partners invited the community to help draft the roadmap asked for by the CST: an online consultation, then an in-person workshop in May 2026. The PLG's outgoing chief executive wrote in autumn 2026 that the government would publish it 'this year'; none had been published on gov.uk or the CST blog by 31 December 2026.",
   "source": "UK Photonics Leadership Group",
   "url": "https://photonicsuk.org/national-roadmap-for-photonics-expression-of-interest-to-participate",
   "short": null,
-  "watch_note": "UK National Photonics Roadmap: expected by the end of 2026, according to the PLG's outgoing chief executive; no date announced",
+  "watch_note": "UK National Photonics Roadmap: promised for 2026 but not published by year end; no new date announced",
   "instrument_id": "uk-photonics-roadmap",
   "added_on": "2026-11-19",
-  "last_verified": "2026-12-15",
+  "last_verified": "2027-01-01",
   "in_scope": true,
-  "changed_on": "2026-12-15",
-  "change_note": "Watch note updated with the outgoing PLG chief executive's statement that the government will publish the roadmap this year."
+  "changed_on": "2027-01-01",
+  "change_note": "Not published by the end of 2026."
  },
  {
   "id": "in-2026-siph-pdk",
@@ -2447,17 +2451,17 @@
   "amount": null,
   "currency": null,
   "amount_note": null,
-  "summary": "Would replace Regulation 2023/1781, explicitly add photonics and PICs to a reinforced Chips for Europe Initiative 2.0, speed up pilot-line industrialisation and add demand-side measures. ITRE leads in Parliament (rapporteur Oliver Schenk, EPP). The Commission says more than €52bn has been committed to production facilities under the first Act. A Council Presidency compromise text of 29 Sep 2026 (ST 13545/26) calls photonics and PICs 'key enabling technologies'.",
+  "summary": "Would replace Regulation 2023/1781, explicitly add photonics and PICs to a reinforced Chips for Europe Initiative 2.0, speed up pilot-line industrialisation and add demand-side measures. ITRE leads in Parliament; rapporteur Oliver Schenk (EPP) published his draft report on 9 November 2026. The Commission says more than €52bn has been committed to production facilities under the first Act. A Council Presidency compromise text of 29 Sep 2026 (ST 13545/26) calls photonics and PICs 'key enabling technologies'.",
   "source": "Council of the EU (ST 10094/26)",
   "url": "https://data.consilium.europa.eu/doc/document/ST-10094-2026-INIT/en/pdf",
   "short": null,
-  "watch_note": "Chips Act 2.0: no Council position yet; a Council working party was due to examine the Presidency's latest compromise text (16380/26) on 14 Dec 2026; Parliament (ITRE) report pending",
+  "watch_note": "Chips Act 2.0: Council working party still examining Presidency compromise texts; Agence Europe reports a negotiating mandate is not expected before the Lithuanian Presidency (first half of 2027); Parliament (ITRE) vote pending",
   "instrument_id": "eu-chips-act",
   "added_on": "2026-11-19",
-  "last_verified": "2026-12-15",
+  "last_verified": "2027-01-01",
   "in_scope": true,
-  "changed_on": "2026-12-15",
-  "change_note": "Watch note updated with the Council working party meeting of 14 Dec 2026."
+  "changed_on": "2027-01-01",
+  "change_note": "Parliament's draft report dated; Council mandate now expected in the first half of 2027."
  },
  {
   "id": "us-2026-1260h-optics",
@@ -2563,14 +2567,16 @@
   "amount": null,
   "currency": null,
   "amount_note": null,
-  "summary": "At a Gwangju policy meeting hosted by Rep. Ahn Do-geol, the Korea Optical Convergence Industry Promotion Association proposed AI-chip optical-interconnect and CPO R&D as a new national programme with shared test and evaluation infrastructure; participants also asked for a dedicated industry body.",
+  "summary": "At a Gwangju policy meeting hosted by Rep. Ahn Do-geol, the Korea Optical Convergence Industry Promotion Association proposed AI-chip optical-interconnect and CPO R&D as a new national programme with shared test and evaluation infrastructure; participants also asked for a dedicated industry body. At a follow-up seminar at GIST on 22 July the association also asked for a national public optical-semiconductor fab, a silicon-photonics research centre and optical-interconnect test infrastructure as national strategic projects.",
   "source": "MTN News",
   "url": "https://news.mtn.co.kr/news-detail/2026071014110410983",
   "short": null,
   "instrument_id": "kr-optical",
   "added_on": "2026-11-19",
-  "last_verified": "2026-11-20",
-  "in_scope": true
+  "last_verified": "2027-01-01",
+  "in_scope": true,
+  "changed_on": "2027-01-01",
+  "change_note": "Adds the association's 22 Jul follow-up seminar at GIST."
  },
  {
   "id": "us-2026-eo-14415",
@@ -2951,16 +2957,18 @@
   "amount": null,
   "currency": null,
   "amount_note": null,
-  "summary": "MOFCOM/GACC Announcement No. 58 of 2026 keeps six October-2025 measures (rare-earth, battery-material, graphite-anode and superhard-material controls) suspended from 11 November 2026 to 10 January 2027; the separate US-specific Ga/Ge/Sb pause still ends on 27 November.",
+  "summary": "MOFCOM/GACC Announcement No. 58 of 2026 keeps six October-2025 measures (rare-earth, battery-material, graphite-anode and superhard-material controls) suspended from 11 November 2026 to 10 January 2027. On 24 December MOFCOM said the US–China Kuala Lumpur joint arrangements are extended from 10 January to 10 July 2027 (as reported by CCTV and The Paper). No MOFCOM announcement extending No. 58 itself had been published by 1 January 2027.",
   "source": "SMM (Shanghai Metals Market)",
   "url": "https://news.metal.com/newscontent/CNTOCBN4QTSC2L3BEOVBYILPAZVOOIHVV6INVPY-china-extends-suspension-of-rare-earth-export-controls-until-january-2027",
   "watch_date": "2027-01-10",
-  "watch_note": "US–China truce and China's suspended export controls run out",
+  "watch_note": "China's suspension of its October-2025 export controls (Announcement No. 58 of 2026) ends unless MOFCOM publishes the extension to 10 Jul 2027 that it announced on 24 Dec",
   "short": null,
   "in_scope": false,
   "excluded_reason": "The six October-2025 measures it pauses cover rare earths, battery materials, graphite and superhard materials, not gallium, germanium or optics.",
   "added_on": "2026-11-19",
-  "last_verified": "2026-11-20"
+  "last_verified": "2027-01-01",
+  "changed_on": "2027-01-01",
+  "change_note": "MOFCOM said on 24 Dec that the Kuala Lumpur arrangements run to 10 Jul 2027; no implementing export-control notice yet."
  },
  {
   "id": "eu-2026-quantum-act-draft",
@@ -3819,8 +3827,10 @@
   "summary": "Interim final rule on quantum and semiconductor technologies, in force on publication. It adds ultra-stable resonator cavities, very low-loss mirrors, narrow-linewidth stabilised lasers and ultra-smooth mirror blanks to the Commerce Control List (6A004, 6A005 and 6C004), alongside large helium refrigerators, cryogenic design software and backside power delivery. Only two licence exceptions apply: US government use, and Strategic Trade Authorization for close allies (Country Group A:5).",
   "source": "Federal Register (91 FR 82664)",
   "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies",
-  "watch_date": "2027-02-16",
-  "watch_note": "Comments close on the BIS interim final rule covering ultra-stable optical cavities"
+  "watch_date": "2027-02-13",
+  "watch_note": "Comments close on the BIS interim final rule covering ultra-stable optical cavities",
+  "changed_on": "2027-01-01",
+  "change_note": "Comment deadline corrected to 13 Feb 2027."
  },
  {
   "precision": "day",
@@ -3829,7 +3839,7 @@
   "amount_note": null,
   "short": null,
   "added_on": "2026-12-15",
-  "last_verified": "2026-12-15",
+  "last_verified": "2027-01-01",
   "in_scope": true,
   "id": "us-2026-match-act",
   "date": "2026-04-13",
@@ -3843,11 +3853,14 @@
   ],
   "status": "Proposed / pending",
   "scope": "Broader (photonics included)",
-  "summary": "Senate bill S.4281, introduced by Senator Ricketts, would require countrywide export controls on 'all deep ultraviolet immersion photolithography machines' and some other chipmaking tools, with Commerce rules due within 150 days and pressure on allied suppliers to match them. The final FY2027 defence bill (H.R. 11244, introduced 8 December 2026) has its own section on aligning chip-equipment controls with allies (Sec. 10323). The House rejected the rule for debating that bill on 10 December, 197–224, and the Rules Committee approved a new one on 14 December.",
+  "summary": "Senate bill S.4281, introduced by Senator Ricketts, would require countrywide export controls on 'all deep ultraviolet immersion photolithography machines' and some other chipmaking tools, with pressure on allied suppliers to match them. The final FY2027 defence bill (H.R. 11244), which carried the same text as Sec. 10323, failed in the House on 16 December (205–216, under suspension of the rules) and was not passed by the Senate. The MATCH Act's provisions passed Congress instead as Sec. 3 of the Export Controls Modernization Act (S. 6088, its own entry).",
   "source": "GovInfo (bill text)",
   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s4281is/html/BILLS-119s4281is.htm",
   "watch_date": "2027-01-03",
-  "watch_note": "MATCH Act (chip-equipment export controls) lapses unless enacted, on its own or in the FY2027 NDAA, before the 119th Congress ends"
+  "watch_note": "MATCH Act (S.4281) lapses as a stand-alone bill when the 119th Congress ends; its text continues in S. 6088",
+  "instrument_id": "us-sme-controls",
+  "changed_on": "2027-01-01",
+  "change_note": "Its lithography controls passed Congress inside S. 6088; the FY2027 NDAA failed."
  },
  {
   "precision": "day",
@@ -3925,6 +3938,114 @@
   "short": null,
   "added_on": "2026-12-15",
   "last_verified": "2026-12-15",
+  "in_scope": true
+ },
+ {
+  "id": "us-2026-ecma",
+  "date": "2026-12-21",
+  "precision": "day",
+  "jurisdiction": "United States",
+  "region": "North America",
+  "title": "Export Controls Modernization Act passes Congress, with MATCH Act controls on immersion DUV lithography",
+  "type": "Legislation & regulation",
+  "actor": "Legislature",
+  "tech": [
+   "Lithography & precision optics"
+  ],
+  "status": "Proposed / pending",
+  "scope": "Broader (photonics included)",
+  "amount": null,
+  "currency": null,
+  "amount_note": null,
+  "summary": "S. 6088 passed the Senate on 20 December and the House on 21 December 2026. Sec. 3 requires Commerce to identify key chokepoint chipmaking equipment, including 'all deep ultraviolet immersion photolithography machines' (dry DUV excluded), weighing advanced optics and lasers, to issue countrywide controls on such US-made equipment within 150 days of enactment, and to seek agreements with allied supplier countries to match them. Other sections cover licences for exporting advanced chips to countries of concern and chip security. A law firm reports the President will neither sign nor veto it, so it would become law on 2 January 2027; not yet confirmed.",
+  "source": "GovInfo (enrolled bill text)",
+  "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/xhtml/BILLS-119s6088enr.html",
+  "short": null,
+  "instrument_id": "us-sme-controls",
+  "added_on": "2027-01-01",
+  "last_verified": "2027-01-01",
+  "in_scope": true,
+  "watch_date": "2027-01-02",
+  "watch_note": "Export Controls Modernization Act (S. 6088) expected to become law without signature; confirm enactment and Public Law number"
+ },
+ {
+  "id": "tw-2026-moea-siph",
+  "date": "2026-12-28",
+  "precision": "day",
+  "jurisdiction": "Taiwan",
+  "region": "Asia-Pacific",
+  "title": "Economy ministry targets 50% of the global silicon-photonics market by 2031",
+  "type": "Strategy & roadmap",
+  "actor": "Government",
+  "tech": [
+   "Silicon photonics",
+   "Optical comms & interconnects"
+  ],
+  "status": "Announced",
+  "scope": "Photonics-specific",
+  "amount": null,
+  "currency": null,
+  "amount_note": "NT$200M for ITRI's 200G silicon-photonics test lab (not counted: currency not converted on the page)",
+  "summary": "At a silicon-photonics press event with more than 20 firms, the economy ministry, through Minister Kung Ming-hsin, set goals of a 12.8 Tbps optical module by 2029 and a rise in the global market share of Taiwan's silicon-photonics industry from about 30% to 50% by 2031. The ministry supported ITRI's NT$200M test laboratory and will continue support through its A+ silicon-photonics subsidy programme; no budget for that programme was given.",
+  "source": "Central News Agency",
+  "url": "https://www.cna.com.tw/news/afe/202612280092.aspx",
+  "short": null,
+  "instrument_id": "tw-siph",
+  "added_on": "2027-01-01",
+  "last_verified": "2027-01-01",
+  "in_scope": true
+ },
+ {
+  "id": "kr-2026-kapid-defence",
+  "date": "2026-05-15",
+  "precision": "day",
+  "jurisdiction": "South Korea",
+  "region": "Asia-Pacific",
+  "title": "Korean photonics industry seminar asks for fast-track certification of optical semiconductors for defence",
+  "type": "Recommendations & advocacy",
+  "actor": "Industry & professional bodies",
+  "tech": [
+   "Lasers, LiDAR & sensing",
+   "Integrated photonics / PICs"
+  ],
+  "status": "Recommended",
+  "scope": "Photonics-specific",
+  "amount": null,
+  "currency": null,
+  "amount_note": null,
+  "summary": "At a National Assembly seminar organised by the photonics industry association KAPID (한국광융합산업진흥회) and co-hosted by 14 lawmakers, with the Korea Photonics Technology Institute and ETRI among the co-organisers, industry speakers asked for a dedicated fast certification and demonstration system for optical semiconductors, a 'spin-in' fast track into defence, a standing matching platform between system firms and suppliers, and a larger defence R&D budget.",
+  "source": "Electronic Times (etnews)",
+  "url": "https://www.etnews.com/20260514000452",
+  "short": null,
+  "instrument_id": "kr-optical",
+  "added_on": "2027-01-01",
+  "last_verified": "2027-01-01",
+  "in_scope": true
+ },
+ {
+  "id": "sg-2026-lam-astar",
+  "date": "2026-11-30",
+  "precision": "day",
+  "jurisdiction": "Singapore",
+  "region": "Asia-Pacific",
+  "title": "Lam Research and A*STAR sign silicon-photonics research agreement",
+  "type": "Programmes & infrastructure",
+  "actor": "Government",
+  "tech": [
+   "Silicon photonics"
+  ],
+  "status": "Announced",
+  "scope": "Photonics-specific",
+  "amount": null,
+  "currency": null,
+  "amount_note": null,
+  "summary": "A master research collaboration agreement under which Lam and A*STAR intend to work on materials and processing for low-loss waveguides, modulators and lasers through Lam's Velocity Lab. No amount was given.",
+  "source": "Singapore EDB",
+  "url": "https://www.edb.gov.sg/en/news-and-insights/lam-research-and-astar-partner-to-advance-silicon-photonics-innovation-in-singapore",
+  "short": null,
+  "instrument_id": "sg-semis",
+  "added_on": "2027-01-01",
+  "last_verified": "2027-01-01",
   "in_scope": true
  }
 ]
